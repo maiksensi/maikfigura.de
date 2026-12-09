@@ -25,7 +25,7 @@ oxfmt owns formatting: single quotes, no semicolons, 2-space indent, 100-charact
 
 ## Commits
 
-Use Conventional Commits, enforced by `commitlint.config.js`. Allowed types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `ci`. Keep the subject lowercase without a full stop, and keep body lines at 100 characters or fewer.
+Use Conventional Commits. CI enforces them with `commitlint.config.js`, except for Renovate's `⬆️ Update ...` commits. Allowed types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `ci`. Keep the subject lowercase without a full stop, and keep body lines at 100 characters or fewer.
 
 ## Gotchas
 
