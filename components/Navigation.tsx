@@ -3,7 +3,6 @@ import { useRouter } from 'next/router'
 import { ReactNode, Ref, useCallback, useEffect, useRef, useState } from 'react'
 import { siteConfig } from '@/lib/config'
 
-// Constants for better maintainability
 const NAV_HEIGHT = 'h-16'
 const NAV_Z_INDEX = 'z-30'
 const OVERLAY_Z_INDEX = 'z-15'
@@ -75,7 +74,6 @@ export default function Navigation() {
   const burgerRef = useRef<HTMLButtonElement>(null)
   const menuRef = useRef<HTMLElement>(null)
 
-  // Memoize functions for better performance
   const closeMenu = useCallback(() => setIsOpen(false), [])
   const toggleMenu = useCallback(() => setIsOpen((prev) => !prev), [])
 
@@ -121,7 +119,6 @@ export default function Navigation() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      {/* Main Navigation Header */}
       <header
         className={`flex justify-end items-center sm:justify-center bg-[var(--color-bg)] border-b border-[var(--color-amber-dim)] ${NAV_HEIGHT} w-full fixed top-0 ${NAV_Z_INDEX}`}
       >
@@ -132,7 +129,6 @@ export default function Navigation() {
           <div className="br-display sm:hidden text-2xl text-[var(--color-amber)] pl-1">
             Maik Figura
           </div>
-          {/* Desktop Navigation */}
           <ul className="hidden sm:flex sm:flex-row">
             {navPages.map((page) => (
               <li key={page} className="mx-1 text-2xl">
@@ -143,7 +139,6 @@ export default function Navigation() {
             ))}
           </ul>
 
-          {/* Mobile Burger Button */}
           <BurgerButton isOpen={isOpen} onClick={toggleMenu} buttonRef={burgerRef} />
         </nav>
       </header>

@@ -10,10 +10,6 @@ interface AboutPageProps {
 }
 
 export default function AboutPage({ aboutContent, workContent }: AboutPageProps) {
-  if (!aboutContent || !workContent) {
-    return <div>Page not found</div>
-  }
-
   return (
     <>
       <SEO
