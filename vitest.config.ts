@@ -12,9 +12,9 @@ export default defineConfig({
     silent: false,
     outputFile: undefined,
   },
-  esbuild: {
+  oxc: {
     target: 'esnext',
-    jsx: 'automatic',
+    jsx: { runtime: 'automatic' },
   },
   resolve: {
     alias: {
