@@ -8,7 +8,7 @@ This site is a small static-first Next.js application, so the testing guide shou
 - **Styling**: Tailwind CSS 4 with PostCSS.
 - **Content**: Markdown files in `content/`, rendered with `marked` and sanitized with DOMPurify in `lib/content.ts`.
 - **Runtime**: Node `24.x`, matching the Vercel production setting.
-- **Package manager**: pnpm 11, pinned through `packageManager` and constrained by `engines.pnpm`.
+- **Package manager**: pnpm 12, pinned through `packageManager` and constrained by `engines.pnpm`.
 
 ## Code conventions
 
