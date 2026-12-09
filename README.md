@@ -4,7 +4,7 @@ Personal homepage of Maik Figura, built with Next.js (Pages Router), React, Type
 
 ## Setup
 
-Node 24 and pnpm 12 are required.
+Node 26 and pnpm 12 are required.
 
 ```bash
 pnpm install
