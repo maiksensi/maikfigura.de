@@ -11,7 +11,7 @@ Personal homepage of Maik Figura. A static Next.js site using the **Pages Router
 
 ## Commands
 
-- Install: `pnpm install` (Node 24, pnpm 11)
+- Install: `pnpm install` (Node 24, pnpm 12)
 - Dev server: `pnpm dev` at http://localhost:3000
 - Format: `pnpm format`
 - Check format, lint, and types: `pnpm validate`
