@@ -6,16 +6,16 @@ test.describe('About Page', () => {
     await page.goto('/about')
   })
 
-  test('should render the black and white noir comic aesthetic', async ({ page }) => {
+  test('should render the amber esper terminal aesthetic', async ({ page }) => {
     const main = page.locator('main')
 
-    await expect(main).toHaveCSS('font-family', /Comic Neue|Comic Sans MS/)
-    await expect(main).toHaveCSS('background-color', 'rgb(255, 255, 255)')
-    await expect(main).toHaveCSS('color', 'rgb(0, 0, 0)')
+    await expect(main).toHaveCSS('font-family', /IBM Plex Mono/)
+    await expect(main).toHaveCSS('background-color', 'rgb(10, 6, 0)')
+    await expect(main).toHaveCSS('color', 'rgb(255, 217, 160)')
 
     const title = page.getByRole('heading', { level: 1, name: /Maik Figura/i })
     await expect(title).toBeVisible()
-    await expect(title).toHaveCSS('font-family', /Bangers/)
+    await expect(title).toHaveCSS('font-family', /VT323/)
 
     const timeline = page.locator('.timeline-cards')
     await expect(timeline).toBeVisible()

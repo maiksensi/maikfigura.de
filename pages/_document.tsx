@@ -29,8 +29,8 @@ export default function Document() {
         <link rel="shortcut icon" href="/favicon.ico?v=20260511-large-mf" />
 
         {/* App meta */}
-        <meta name="theme-color" content="#000000" />
-        <meta name="msapplication-TileColor" content="#000000" />
+        <meta name="theme-color" content="#0a0600" />
+        <meta name="msapplication-TileColor" content="#0a0600" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />

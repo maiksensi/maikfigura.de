@@ -24,61 +24,69 @@ export default function AboutPage({ aboutContent, workContent }: AboutPageProps)
       <main
         id="main"
         tabIndex={-1}
-        className="comic-shell relative isolate min-h-screen overflow-hidden pt-4 pl-4 pr-4 pb-8 leading-relaxed text-[var(--color-fg)] bg-[var(--color-bg)] focus:outline-none"
+        className="crt-shell relative isolate min-h-screen overflow-hidden pt-4 pl-4 pr-4 pb-8 leading-relaxed text-[var(--color-fg)] bg-[var(--color-bg)] focus:outline-none"
       >
         <div className="relative z-10 mt-20 mx-auto max-w-6xl px-0 md:px-8 xl:px-16">
-          <section className="comic-panel comic-hero mb-14 px-4 pt-6 pb-12 md:px-10 md:pt-8 md:pb-14">
-            <p className="comic-caption mb-6 text-xs md:text-sm -rotate-1">
-              Issue #1 &middot; System architect / resilient software / human-centered craft
-            </p>
-            <h1 className="comic-title mb-10 md:mb-12">
-              <span className="sr-only">About </span>Maik Figura
-            </h1>
-            <p className="speech-bubble max-w-2xl text-base font-bold md:text-xl">
-              Building resilient systems with domain language, observability, and a bias for useful
-              software!
-            </p>
-            <span
-              aria-hidden="true"
-              className="comic-burst absolute right-3 top-3 hidden sm:inline-block md:right-8 md:top-6"
-            >
-              <span>POW!</span>
-            </span>
+          <section className="esper-frame mb-14">
+            <div aria-hidden="true" className="esper-hud">
+              <span>Esper 2.4 // photo analysis</span>
+              <span>Track 45 left // stop</span>
+              <span>Enhance 224 to 176</span>
+            </div>
+            <div className="esper-viewport px-5 pt-10 pb-14 md:px-14 md:pt-14 md:pb-20">
+              <span aria-hidden="true" className="esper-target hidden md:block" />
+              <div className="relative z-10">
+                <p className="br-caption mb-8 text-xs md:text-sm">
+                  Stuttgart, November 2019 &middot; System architect / collaboration over processes
+                </p>
+                <h1 className="br-title mb-10 md:mb-12">
+                  <span className="sr-only">About </span>Maik Figura
+                </h1>
+                <p className="br-terminal max-w-2xl text-base md:text-lg">
+                  Building resilient systems with domain language, observability, and a bias for
+                  useful software.
+                </p>
+              </div>
+            </div>
+            <div aria-hidden="true" className="esper-hud">
+              <span>X 0224 // Y 0176 // Z 4.0</span>
+              <span>48.78 N // 9.18 E</span>
+            </div>
           </section>
 
           <ul
             aria-label="Highlights"
-            className="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-6 mb-16"
+            className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-16"
           >
-            <li className="stat-card">
-              <span className="stat-card-value">10+</span>
-              <span className="stat-card-label">Years Exp</span>
+            <li className="vk-card">
+              <span className="vk-card-value">10+</span>
+              <span className="vk-card-label">Years Exp</span>
             </li>
-            <li className="stat-card">
-              <span className="stat-card-value">People</span>
-              <span className="stat-card-label">Before systems</span>
+            <li className="vk-card">
+              <span className="vk-card-value">People</span>
+              <span className="vk-card-label">Before systems</span>
             </li>
-            <li className="stat-card">
-              <span className="stat-card-value">Resilience</span>
-              <span className="stat-card-label">By design</span>
+            <li className="vk-card">
+              <span className="vk-card-value">Resilience</span>
+              <span className="vk-card-label">By design</span>
             </li>
-            <li className="stat-card">
-              <span className="stat-card-value">Collaboration</span>
-              <span className="stat-card-label">Before Processes</span>
+            <li className="vk-card">
+              <span className="vk-card-value">Collab&shy;oration</span>
+              <span className="vk-card-label">Before Processes</span>
             </li>
           </ul>
 
           <div className="grid md:grid-cols-2 gap-12">
             <div>
-              <h2 className="comic-heading text-3xl mb-8">Origin story</h2>
+              <h2 className="br-heading text-3xl mb-8">Origin story</h2>
               <div
-                className="adoc-content comic-panel p-5 text-lg md:p-6"
+                className="adoc-content br-panel p-5 text-base md:p-6"
                 dangerouslySetInnerHTML={{ __html: aboutContent.html }}
               />
             </div>
 
             <div>
-              <h2 className="comic-heading text-3xl mb-4">The adventures so far</h2>
+              <h2 className="br-heading text-3xl mb-4">The adventures so far</h2>
               <div
                 className="adoc-content timeline-cards"
                 dangerouslySetInnerHTML={{ __html: workContent.html }}

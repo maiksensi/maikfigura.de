@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import type { CSSProperties } from 'react'
 import Navigation from '@/components/Navigation'
 import { SEO } from '@/components/SEO'
 
@@ -11,21 +10,17 @@ export default function Custom404() {
       <main
         id="main"
         tabIndex={-1}
-        className="comic-shell min-h-screen pt-4 px-4 leading-relaxed focus:outline-none"
+        className="crt-shell min-h-screen pt-4 px-4 leading-relaxed focus:outline-none"
       >
         <div className="mt-28 mx-auto max-w-2xl text-center">
-          <span
-            aria-hidden="true"
-            className="comic-burst mb-8"
-            style={{ '--burst-size': '12rem' } as CSSProperties}
-          >
-            <span>BLAM!</span>
-          </span>
-          <h1 className="comic-heading text-5xl mb-8">404 - Page Not Found</h1>
-          <p className="speech-bubble mb-14 text-lg font-bold">
+          <p aria-hidden="true" className="esper-readout mb-8">
+            Esper // Enhance 224 to 176 // No match
+          </p>
+          <h1 className="br-heading text-4xl mb-10 md:text-6xl">404 - Page Not Found</h1>
+          <p className="br-terminal mb-14 text-left text-base">
             Sorry, the page you are looking for does not exist.
           </p>
-          <Link href="/about" className="comic-button">
+          <Link href="/about" className="br-button">
             Go to About Page
           </Link>
         </div>
