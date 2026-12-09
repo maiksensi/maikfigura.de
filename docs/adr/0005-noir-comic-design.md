@@ -2,7 +2,7 @@
 
 ## Status
 
-Superseded by [ADR 0008](0008-esper-terminal-design.md). Previously accepted; superseded [ADR 0003](0003-comic-visual-design-system.md). The arcade alternative, [ADR 0004](0004-arcade-visual-design-system.md), was rejected.
+Superseded by [ADR 0007](0007-esper-terminal-design.md). Previously accepted; superseded [ADR 0003](0003-comic-visual-design-system.md). The site owner rejected the arcade alternative, [ADR 0004](0004-arcade-visual-design-system.md).
 
 ## Context
 

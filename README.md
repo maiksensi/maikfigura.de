@@ -4,7 +4,7 @@ Personal homepage of Maik Figura, built with Next.js (Pages Router), React, Type
 
 ## Setup
 
-Node 26 and pnpm 12 are required.
+You need Node 26 and pnpm 12.
 
 ```bash
 pnpm install
@@ -27,7 +27,7 @@ The dev server runs at <http://localhost:3000>. `/` redirects to `/about`.
 
 1. Create a Markdown file in `content/`, for example `content/talks.md`. The first `# Heading` becomes the page title.
 2. Add the slug (`talks`) to `navPages` in `lib/config.ts`.
-3. The page is prerendered at `/{slug}`.
+3. Next.js prerenders the page at `/{slug}`.
 
 `about.md` and `work.md` feed the custom `/about` page and have no route of their own.
 

@@ -79,8 +79,8 @@ The testing sensor is the observable evidence that a change works through its us
 
 - Relevant automated checks pass for the touched surface.
 - `pnpm format:check` reports no formatting issues (also enforced by `pnpm validate` and CI).
-- The matching page or flow has been exercised manually, not just read in source.
-- Any skipped check is named with the reason and the residual risk.
+- You exercised the matching page or flow by hand, not just read its source.
+- The report names any skipped check, with the reason and the residual risk.
 
 ## Current critical scenarios
 
@@ -88,7 +88,7 @@ The testing sensor is the observable evidence that a change works through its us
 - Every page hydrates in the production build with no CSP violations (`e2e/csp.spec.ts`).
 - Desktop navigation exposes all configured pages and marks the active page.
 - Mobile burger opens, closes, locks body scroll while open, moves focus into the menu, returns focus on Escape, and keeps link labels stable.
-- `/about` keeps the amber Esper terminal contract (see `docs/adr/0008-esper-terminal-design.md`): screen background `#0a0600`, pale amber text `#ffd9a0`, IBM Plex Mono body, VT323 headline, timeline cards, and no axe violations.
+- `/about` keeps the amber Esper terminal contract (see `docs/adr/0007-esper-terminal-design.md`): screen background `#0a0600`, pale amber text `#ffd9a0`, IBM Plex Mono body, VT323 headline, timeline cards, and no axe violations.
 - The hero and stat panels stay contained on mobile widths instead of forcing the page wider than the viewport.
 - Keyboard users can skip to the main content, and the closed mobile menu is `inert`, so its links are not in the tab order.
 

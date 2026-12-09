@@ -7,7 +7,7 @@ Personal homepage of Maik Figura. A static Next.js site using the **Pages Router
 ## Rules
 
 - Pin exact dependency versions, for example `"next": "16.3.6"`. Never add `^` or `~`.
-- A change is done only when `pnpm validate`, `pnpm test`, `pnpm build`, and `pnpm test:e2e` all pass. CI runs the same checks.
+- Treat a change as done only when `pnpm validate`, `pnpm test`, `pnpm build`, and `pnpm test:e2e` all pass. CI runs the same checks.
 
 ## Commands
 
@@ -29,7 +29,7 @@ Use Conventional Commits. CI enforces them with `commitlint.config.js`, except f
 
 ## Gotchas
 
-- `docs/*` is gitignored. Only the three guides below and `docs/adr/` are tracked.
+- `.gitignore` excludes `docs/*`. Git tracks only the three guides below and `docs/adr/`.
 - Keep the DOMPurify allowlist in `lib/content.ts` and the CSP in `next.config.ts` as tight as they are. Widen them only for a specific, reviewed need.
 - The visual design is a tested contract. Read `docs/adr/` before you change styles.
 

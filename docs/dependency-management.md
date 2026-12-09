@@ -8,7 +8,7 @@ This project pins every dependency to an exact version. No `^`, no `~`, no range
 - **No silent majors.** A range like `^4.0.0` lets a bump slip in without review. That is exactly how `asciidoctor` 4.x once entered the build and broke Vercel prerendering. Every version change should be a deliberate, reviewed diff.
 - **Renovate stays useful.** Pins do not block updates. Renovate opens a PR for each new version as an explicit change you can read, test, and merge or reject.
 
-## How it is enforced
+## Enforcement
 
 Two layers:
 

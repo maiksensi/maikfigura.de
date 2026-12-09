@@ -17,7 +17,7 @@ Shared shell behavior lives in React components such as `Navigation`, while visu
 ## Consequences
 
 - The public site remains fast, static-first, and simple to deploy.
-- Content pages can be added through Markdown files and `siteConfig.navPages`.
+- A Markdown file plus an entry in `siteConfig.navPages` adds a content page.
 - `about.md` and `work.md` only feed `/about` and get no route of their own.
 - The custom `/about` page can evolve visually without disrupting the generic Markdown page renderer.
 - Build and Playwright tests are the main safety net for route generation, responsive navigation, and CSS compilation.
@@ -25,5 +25,5 @@ Shared shell behavior lives in React components such as `Navigation`, while visu
 ## Guardrails
 
 - Avoid heavy client dependencies for presentation-only effects.
-- Keep navigation labels, ARIA attributes, and mobile menu behavior stable unless tests are updated with intent.
+- Keep navigation labels, ARIA attributes, and mobile menu behavior stable unless you update the tests on purpose.
 - Preserve the root redirect to `/about`.

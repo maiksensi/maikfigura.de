@@ -1,4 +1,4 @@
-# ADR 0008: Esper Terminal Design
+# ADR 0007: Esper Terminal Design
 
 ## Status
 
@@ -6,13 +6,13 @@ Accepted. Supersedes [ADR 0005](0005-noir-comic-design.md).
 
 ## Context
 
-The site owner asked for a redesign after the original Blade Runner film from 1982 and compared three variants: a night city with magenta and cyan neon, the live noir comic design with one magenta neon accent, and this one. He chose this one and rejected the other two. It narrows the film down to its machines: the Esper photo analyser, which zooms into a photograph until it finds the detail that matters, and the Voight-Kampff test. Zooming in until you find the cause is what observability work does, so the metaphor fits the owner's profession.
+The site owner asked for a redesign after the original Blade Runner film from 1982. This design narrows the film down to its machines: the Esper photo analyser, which zooms into a photograph until it finds the detail that matters, and the Voight-Kampff test. Zooming in until you find the cause is what observability work does, so the metaphor fits the owner's profession.
 
 ## Decision
 
 - The whole site is one amber phosphor screen: scanlines over a vignette, and no second hue.
 - VT323 for the title, headings, navigation, and HUD text; IBM Plex Mono for body text. Both load through `next/font/google`, so they are self-hosted and need no CSP change.
-- Tokens: screen `#0a0600`, body text `#ffd9a0`, amber `#ffb547`, dim amber `#c98a35` for borders and secondary text, panel `#120b02`, and cream `#fff3d6` for the focus ring.
+- Tokens: screen `#0a0600`, body text `#ffd9a0`, amber `#ffb547`, dim amber `#c98a35` for borders and secondary text, and cream `#fff3d6` for the focus ring.
 - The hero is a photo-analysis viewport: corner brackets, a faint grid, a crosshair with a target box, and HUD rows with Esper commands ("Track 45 left // stop", "Enhance 224 to 176") and the coordinates of Stuttgart.
 - The highlights are Voight-Kampff readouts with a dotted response meter.
 - Inversion marks emphasis: the current page, year tags, and hovered links are amber blocks with dark text.
