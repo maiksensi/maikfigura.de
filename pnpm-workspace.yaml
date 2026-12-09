@@ -1,11 +1,12 @@
+# Pin every dependency to an exact version when running `pnpm add`.
+# Range prefixes (^, ~) let transitive major/minor bumps slip into the build
+# and are the reason a Renovate range once dragged in a broken major.
+saveExact: true
+savePrefix: ''
+
 # 2880 min = 2 days: safety net kept below renovate.json's 3-day gate.
 minimumReleaseAge: 2880
 
 allowBuilds:
   esbuild: true
   sharp: true
-minimumReleaseAgeExclude:
-  # Renovate security update: dompurify@3.4.11
-  - dompurify@3.4.11
-  # Renovate security update: next@16.2.11
-  - next@16.2.11

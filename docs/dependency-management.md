@@ -12,7 +12,7 @@ This project pins every dependency to an exact version. No `^`, no `~`, no range
 
 Two layers:
 
-1. **Prevention — `.npmrc`.** `save-exact=true` makes `pnpm add <pkg>` write an exact version instead of a `^` range. You do not have to remember to strip the prefix.
+1. **Prevention — `pnpm-workspace.yaml`.** `saveExact: true` and `savePrefix: ''` make `pnpm add <pkg>` write an exact version instead of a `^` range. You do not have to remember to strip the prefix. Since pnpm 11, pnpm reads these settings only from `pnpm-workspace.yaml`, not from `.npmrc`.
 2. **Detection — the pinning sensor.** `test/dependency-pinning.test.ts` reads `package.json` and fails if any entry in `dependencies`, `devDependencies`, `optionalDependencies`, or `peerDependencies` is not an exact `MAJOR.MINOR.PATCH` version. It runs with `pnpm test`.
 
 The CI harness (`.github/workflows/on-push-and-pr.yml`) runs `pnpm validate` and `pnpm test` on every push and pull request, so a stray range prefix or a formatting slip fails the build before merge.
@@ -20,7 +20,7 @@ The CI harness (`.github/workflows/on-push-and-pr.yml`) runs `pnpm validate` and
 ## Adding a dependency
 
 ```bash
-corepack pnpm add <package>          # writes an exact version thanks to .npmrc
+corepack pnpm add <package>          # writes an exact version thanks to pnpm-workspace.yaml
 corepack pnpm add -D <package>       # dev dependency
 ```
 

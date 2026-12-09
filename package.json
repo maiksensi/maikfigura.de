@@ -7,7 +7,7 @@
   "packageManager": "pnpm@12.27.0+sha512.49a274cf0cd4b3674b4f03c089f686cd7437083d35f4393146f9262c1b3bb7cede18743b849b4d28c48b693952597e8f59da02115c53142b691e38e852088d05",
   "engines": {
     "node": "26.x",
-    "pnpm": ">=11.0.0"
+    "pnpm": ">=12.0.0"
   },
   "scripts": {
     "dev": "next dev --turbo",
@@ -35,6 +35,8 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@playwright/test": "1.65.2",
     "@tailwindcss/postcss": "4.3.5",
     "@testing-library/jest-dom": "8.0.0",
@@ -46,7 +48,6 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/ui": "5.1.2",
-    "autoprefixer": "10.7.1",
     "jsdom": "31.0.1",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
